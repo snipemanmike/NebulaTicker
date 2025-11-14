@@ -1,6 +1,4 @@
-# Market Pulse Ribbon
-
-> Rename the repo however you like — this readme assumes **Market Pulse Ribbon** as a placeholder.
+Nebula Ticker
 
 An Electron + React ticker that floats across the top of your monitor like a translucent trading desk ribbon. It streams equities, crypto, metals, and commodities directly from Finnhub, hydrates sparklines locally, and pins itself on monitor three (or the highest monitor available) so you can keep the market in sight while you work.
 
