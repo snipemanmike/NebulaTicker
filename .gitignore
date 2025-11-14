@@ -6,5 +6,4 @@ dist-electron/
 *.log
 *.py[cod]
 __pycache__/
-docs/
 config.json
