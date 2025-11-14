@@ -1,0 +1,10 @@
+.env
+node_modules/
+dist/
+dist-electron/
+.vite/
+*.log
+*.py[cod]
+__pycache__/
+docs/
+config.json

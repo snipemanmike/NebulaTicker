@@ -1,0 +1,45 @@
+{
+  "finnhub_api_key": "YOUR_FINNHUB_TOKEN",
+  "fred_api_key": "YOUR_FRED_TOKEN",
+  "streams": [
+    {
+      "title": "Major Stocks",
+      "items": [
+        {"label": "SPY", "symbol": "SPY"},
+        {"label": "QQQ", "symbol": "QQQ"},
+        {"label": "AAPL", "symbol": "AAPL"},
+        {"label": "MSFT", "symbol": "MSFT"},
+        {"label": "NVDA", "symbol": "NVDA"},
+        {"label": "TSLA", "symbol": "TSLA"}
+      ]
+    },
+    {
+      "title": "Crypto & Precious Metals",
+      "items": [
+        {"label": "BTC", "symbol": "BINANCE:BTCUSDT"},
+        {"label": "ETH", "symbol": "BINANCE:ETHUSDT"},
+        {"label": "Gold", "symbol": "OANDA:XAU_USD"},
+        {"label": "Silver", "symbol": "OANDA:XAG_USD"},
+        {"label": "Platinum", "symbol": "OANDA:XPT_USD"}
+      ]
+    },
+    {
+      "title": "Energy & Commodities",
+      "items": [
+        {"label": "WTI", "symbol": "OANDA:WTICO_USD"},
+        {"label": "Brent", "symbol": "OANDA:BCO_USD"},
+        {"label": "Nat Gas", "symbol": "OANDA:NATGAS_USD"},
+        {"label": "Copper", "symbol": "OANDA:XCU_USD"}
+      ]
+    }
+  ],
+  "bond_series": [
+    {"label": "US 2Y", "series_id": "DGS2"},
+    {"label": "US 10Y", "series_id": "DGS10"},
+    {"label": "US 30Y", "series_id": "DGS30"}
+  ],
+  "ui": {
+    "refresh_ms": 1000,
+    "theme": "dark"
+  }
+}
