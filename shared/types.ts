@@ -1,6 +1,7 @@
 export interface StreamItem {
   label: string;
   symbol: string;
+  id: string; // Unique ID for drag and drop
 }
 
 export interface StreamGroup {
@@ -13,9 +14,19 @@ export interface BondSeries {
   seriesId: string;
 }
 
+export interface LayoutConfig {
+  rows: number;
+  cols: number;
+  tintCards?: boolean;
+  transparency?: number; // 0 to 100 (opacity percent)
+}
+
 export interface WidgetConfigPayload {
-  streams: StreamGroup[];
+  streams: StreamGroup[]; // We might deprecate this or use a single group
+  items: StreamItem[]; // Flat list for the new grid
   bondSeries: BondSeries[];
+  layout: LayoutConfig;
+  finnhubApiKey?: string; // Passed to frontend for search if needed, or handled in backend
 }
 
 export interface PricePoint {
@@ -43,4 +54,11 @@ export interface MarketInitPayload {
   config: WidgetConfigPayload;
   quotes: QuoteSnapshotPayload[];
   bonds: BondSnapshotPayload[];
+}
+
+export interface SearchResult {
+  description: string;
+  displaySymbol: string;
+  symbol: string;
+  type: string;
 }
